@@ -1,0 +1,2 @@
+pycryptoplus~=0.0.1
+qt-range-slider~=0.2.7
